@@ -20,3 +20,27 @@ O sistema de avaliação terá um impacto significativo na gestão e melhoria do
 
 Uma boa solução para o problema seria o desenvolvimento de um sistema de avaliação unificado e de fácil acesso para a prefeitura e locais pertencentes à mesma. O sistema deverá permitir a avaliação de diferentes aspectos, como infraestrutura, limpeza, segurança, atendimento ao público, entre outros, além de gerar relatórios e estatísticas para auxiliar na tomada de decisões estratégicas. Além disso, o sistema deverá ser intuitivo e acessível para os usuários, tanto para os funcionários responsáveis pela avaliação quanto para os cidadãos que desejam fazer sugestões e reclamações sobre os serviços prestados.
 
+## Principais Envolvidos e suas Características
+
+### Usuários do Sistema
+
+Os usuários do sistema serão compostos por dois perfis:
+
+* Funcionários da prefeitura: responsáveis pela gestão dos locais públicos, como praças, parques e bibliotecas. Eles serão responsáveis por registrar as avaliações realizadas pelos usuários e gerenciar as informações coletadas pelo sistema.
+
+* Cidadãos: usuários do sistema que frequentam os locais públicos administrados pela prefeitura e que desejam deixar sua opinião sobre esses locais. Eles poderão avaliar diferentes aspectos, como limpeza, iluminação, segurança, entre outros.
+
+### Desenvolvedores do Sistema
+
+No desenvolvimento do sistema, estarão envolvidos os seguintes profissionais:
+
+* Desenvolvedores: serão responsáveis pela criação e implementação do sistema, desenvolvendo as funcionalidades e garantindo a integridade e segurança das informações.
+
+* Analistas de requisitos: serão responsáveis por levantar os requisitos do sistema junto aos usuários e demais partes interessadas, garantindo que o sistema atenda às necessidades e expectativas dos usuários.
+
+* Designers: serão responsáveis pela criação da interface do sistema, garantindo que a mesma seja intuitiva, agradável e de fácil utilização para os usuários.
+
+* Testadores: serão responsáveis por realizar testes no sistema, buscando por erros e garantindo que o mesmo esteja funcionando de forma adequada antes de ser disponibilizado para os usuários.
+
+* Gerente de projeto: será responsável por coordenar as atividades do projeto, garantindo que as metas sejam alcançadas dentro do prazo.
+
