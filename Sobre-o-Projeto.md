@@ -15,3 +15,19 @@ A delimitação deste projeto inclui as seguintes restrições:
 * As avaliações serão moderadas por uma equipe responsável pela prefeitura, para evitar conteúdos ofensivos ou falsos.
 * O aplicativo não terá funcionalidades para agendamento de serviços ou contato direto com os estabelecimentos avaliados.
 * O projeto não inclui a implementação de um sistema de premiação ou incentivo para os estabelecimentos com melhor avaliação.
+
+### Método de Trabalho
+
+O método de trabalho adotado para o desenvolvimento deste projeto será baseado nas seguintes etapas:
+
+1. Levantamento de requisitos: identificação e análise das necessidades e objetivos do sistema, bem como das funcionalidades a serem implementadas.
+
+2. Análise e projeto: definição da arquitetura do sistema, identificação dos principais módulos, escolha das tecnologias a serem utilizadas, elaboração do diagrama de classes e de sequência.
+
+3. Implementação: desenvolvimento do código-fonte, seguindo as especificações definidas nas etapas anteriores.
+
+4. Testes: realização de testes unitários e integrados, com o objetivo de garantir o funcionamento correto do sistema.
+
+5. Entrega: finalização do projeto, com a entrega do software ao cliente e documentação do mesmo.
+
+Para a execução dessas etapas, será utilizada a metodologia ágil SCRUM, uma vez que a sua natureza possibilita o auxílio na gestão do desenvolvimento de projetos de rápida entrega. Além disso, utilizamos a Programação Orientada a Objetos como forma de modelagem, tendo em vista as suas inúmeras vantagens tais como a facilidade na manutenção do código e a diminuição do ciclo de desenvolvimento, por exemplo.
