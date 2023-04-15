@@ -19,3 +19,7 @@ Este projeto é de grande relevância para a prefeitura, pois permitirá a melho
 
 O tema deste projeto é a criação de um aplicativo de avaliação para a prefeitura, com o objetivo de promover transparência e participação cidadã na gestão pública. O aplicativo permitirá que os cidadãos avaliem os serviços oferecidos pela prefeitura e seus órgãos, bem como os locais públicos pertencentes ao município, como praças, parques e prédios públicos. O objetivo é fornecer um canal direto de comunicação entre os cidadãos e a prefeitura, permitindo que os gestores tenham um feedback mais direto e preciso sobre a qualidade dos serviços oferecidos e possam tomar ações para melhorar a experiência do usuário.
 
+### Justificativa da Escolha do Tema
+
+A justificativa para a escolha do tema do projeto é baseada na necessidade de uma ferramenta eficiente para a avaliação dos serviços prestados pela prefeitura e suas instituições públicas. A implementação de um sistema de avaliação em totens e telas desktops visa proporcionar maior acessibilidade à população, permitindo que os usuários possam avaliar os serviços prestados em qualquer lugar e a qualquer hora. Além disso, esse tipo de sistema pode contribuir para a melhoria contínua dos serviços públicos e para a aproximação entre a população e as instituições governamentais, uma vez que permite a manifestação da opinião dos cidadãos de forma rápida e direta.
+
