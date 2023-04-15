@@ -1,5 +1,3 @@
-Welcome to the Projeto_Satisfacao wiki!
-
 ## Introdução
 
 ### Objetivo
