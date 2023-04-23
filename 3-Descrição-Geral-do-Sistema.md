@@ -6,7 +6,7 @@ O sistema será projetado com foco na usabilidade e acessibilidade, para garanti
 
 ## Descrição do Problema
 
-O problema a ser resolvido com o desenvolvimento do sistema é a falta de um sistema de avaliação unificado para a prefeitura e locais pertencentes à mesma. A ausência de um sistema de avaliação dificulta o acompanhamento do desempenho dos serviços prestados e das condições de infraestrutura dos locais, dificultando a tomada de decisões estratégicas e a implementação de melhorias.
+O problema a ser resolvido com o desenvolvimento do sistema, é a falta de um software de avaliação unificado para a prefeitura e locais pertencentes à mesma. A ausência de um sistema de avaliação dificulta o acompanhamento do desempenho dos serviços prestados e das condições de infraestrutura dos locais, dificultando a tomada de decisões estratégicas e a implementação de melhorias nas áreas que serão destinadas o sistema.
 
 ### Quem é afetado pelo sistema?
 
@@ -14,7 +14,7 @@ O sistema afetará diretamente os funcionários da prefeitura responsáveis pela
 
 ### Qual é o impacto do sistema?
 
-O sistema de avaliação terá um impacto significativo na gestão e melhoria dos serviços públicos prestados pela prefeitura e locais pertencentes à mesma. Com o acompanhamento mais eficiente do desempenho e condições dos locais e serviços, será possível identificar pontos de melhoria e implementar soluções para garantir a qualidade e eficiência desses serviços.
+O sistema de avaliação terá um impacto significativo na gestão e melhoria dos serviços públicos prestados pela prefeitura e locais que lhe pertencem. Com o acompanhamento mais eficiente do desempenho e condições dos locais e serviços oferecidos, será possível identificar pontos de melhoria e implementar soluções para garantir a qualidade e eficiência desses serviços.
 
 ### Qual seria uma boa solução para o problema?
 
