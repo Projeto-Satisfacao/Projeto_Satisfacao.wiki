@@ -38,7 +38,7 @@ No desenvolvimento do sistema, estarão envolvidos os seguintes profissionais:
 
 * Analistas de requisitos: serão responsáveis por levantar os requisitos do sistema junto aos usuários e demais partes interessadas, garantindo que o sistema atenda às necessidades e expectativas dos usuários.
 
-* Designers: serão responsáveis pela criação da interface do sistema, garantindo que a mesma seja intuitiva, agradável e de fácil utilização para os usuários.
+* Designers: serão responsáveis pela criação da interface do sistema, garantindo que a mesma seja facilmente acessível, intuitiva, agradável e de fácil utilização para os usuários.
 
 * Testadores: serão responsáveis por realizar testes no sistema, buscando por erros e garantindo que o mesmo esteja funcionando de forma adequada antes de ser disponibilizado para os usuários.
 
