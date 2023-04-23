@@ -18,7 +18,7 @@ O sistema de avaliação terá um impacto significativo na gestão e melhoria do
 
 ### Qual seria uma boa solução para o problema?
 
-Uma boa solução para o problema seria o desenvolvimento de um sistema de avaliação unificado e de fácil acesso para a prefeitura e locais pertencentes à mesma. O sistema deverá permitir a avaliação de diferentes aspectos, como infraestrutura, limpeza, segurança, atendimento ao público, entre outros, além de gerar relatórios e estatísticas para auxiliar na tomada de decisões estratégicas. Além disso, o sistema deverá ser intuitivo e acessível para os usuários, tanto para os funcionários responsáveis pela avaliação quanto para os cidadãos que desejam fazer sugestões e reclamações sobre os serviços prestados.
+Uma boa solução para o problema seria o desenvolvimento de um sistema de avaliação unificado e de fácil acesso para a prefeitura e locais nos quais lhe pertencem. O sistema deverá permitir a avaliação de diferentes aspectos, como infraestrutura, limpeza, segurança, atendimento ao público, entre outros, além de gerar relatórios e estatísticas para auxiliar na tomada de decisões estratégicas. Além disso, o sistema deverá ser intuitivo e acessível para os usuários, tanto para os funcionários responsáveis pela avaliação quanto para os cidadãos que desejam fazer sugestões e reclamações sobre os serviços prestados.
 
 ## Principais Envolvidos e suas Características
 
